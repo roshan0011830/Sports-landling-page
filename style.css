@@ -71,7 +71,7 @@ logo img {
 }
 
 .sidebar {
-    top: 3.5rem;
+    top: 4.5rem;
     right: 0;
     position: absolute;
     background-color: rgba(0, 0, 0, 0.776);
@@ -142,7 +142,7 @@ logo img {
 
 .hero-image {
     min-width: 45%;
-    min-height: 100%;
+    max-height: 100%;
     /* background-color: sienna; */
     background: url("./assets/shoes3.png");
     background-position: center;
@@ -225,7 +225,7 @@ logo img {
     }
 
     .left-hero h1 {
-        font-size: 2.5rem;
+        font-size: 2rem;
     }
 
 
