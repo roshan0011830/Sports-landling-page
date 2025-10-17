@@ -28,7 +28,7 @@ The website includes:
 ---
 
 ## 🚀 Live Demo  
-🔗 [Click to View Live Project](https://roshan0011830.github.io/sports-landling-page/)
+🔗 [Click to View Live Project](https://roshan0011830.github.io/sports-landing-page/)
 
 ---
 
